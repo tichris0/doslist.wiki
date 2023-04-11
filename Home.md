@@ -1,6 +1,6 @@
 # Welcome to the doslist wiki!
 
-This is a small 386 assembler app I wrote back in the 90s to replace the MSDOS "dir" function which is really slow.  This implementation uses direct screen access to speed up the output.  It also adds a host of neat features that are useful for users & developers alike
+This is a small 386 assembler app I wrote back in the 90s to replace the MSDOS "dir" function which is really slow.  This implementation uses direct screen access to speed up the output and is only meant to work with MSDOS 3.0 - 6.22 .  It also adds a host of neat features that are useful for users & developers alike.  It may work on MSDOS 7.x+ but it doesn't support long filenames.
 
 # Features
 * Filetype coloring
